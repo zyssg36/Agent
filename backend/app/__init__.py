@@ -1,0 +1,1 @@
+"""Agentic securities analysis backend."""
